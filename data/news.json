@@ -1,5 +1,15 @@
 {
-  "fetchedAt": "2026-11-19T15:28:39.437Z",
+  "fetchedAt": "2026-12-05T20:05:47.164Z",
   "source": "Google News RSS",
-  "items": []
+  "items": [
+    {
+      "id": "97a8ff567d",
+      "title": "Ayala Malls Evo City expands Kawit retail, adds Junkyard Foodpark",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS0dGQ2pzUVV6blkzMmRoSVFYOU5aX0drY3VSNGxaNmM5VEhtVGsxbkFKTUxEU3c2Ymh5c29iWV9SSHk0OXZweWxBLWJVLWR5ZHVUSzd1WUpPWW5XN1BtZjhUc0NGQlRmNlZ5aFFHMmZiMnhHaUVyelhxQmNFeXBEUjJZNk1SbFJLYzBMNUxMdw?oc=5",
+      "source": "InsiderPH",
+      "publishedAt": "2026-12-04T09:03:50.000Z",
+      "category": "barangay",
+      "topic": "announcement"
+    }
+  ]
 }
