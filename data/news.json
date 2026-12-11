@@ -1,5 +1,24 @@
 {
-  "fetchedAt": "2026-11-19T15:28:39.437Z",
+  "fetchedAt": "2026-12-11T09:00:23.087Z",
   "source": "Google News RSS",
-  "items": []
+  "items": [
+    {
+      "id": "6ffb40b0f1",
+      "title": "Kawit to Biñan drops to 45 minutes as the full CALAX opens and the new stretch goes toll-free for a month",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVWmR2V1pDN09ZMThmUzd6YUVYcWZ4WG13emJQSGJza0pxZXhrOE9YTjdGdUJzbFJMMVVtSEJZdHdacXZkTThaaGVoRm1TR0VqRkx2cFBmdDFFMWQ4Y0RRRDJncUdPVEcxRW9HTnc2Q21HLVZ3anlpWHFROGdtM28?oc=5",
+      "source": "astig.ph",
+      "publishedAt": "2026-12-09T14:35:35.000Z",
+      "category": "traffic",
+      "topic": "traffic"
+    },
+    {
+      "id": "b5a68d5076",
+      "title": "President Ferdinand “Bongbong” Marcos Jr. leads the inauguration of the Cavite-Laguna Expressway (CALAX) Project Subsections 1 and 2 and the CAVITEX-CALAX Link (CCLINK) in Barangay Pasong Camachile II, General Trias City, Cavite on Wednesday.\n\nAlso present is Metro Pacific Investments Corp. chairman Manuel V. Pangilinan.\n\nThe newly opened 18-kilometer sections connect Kawit to Governor’s Drive in General Trias City, providing a direct link between CALAX and the Manila-Cavite Expressway.\n\nThe opening brings CALAX’s operational length to 44.6 kilometers, connecting Kawit, Cavite to Mamplasan, Biñan, Laguna, and reducing travel time from about 1 hour and 30 minutes to 40 minutes. (Photos by Ryan Baldemor/The Philippine STAR)",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUXcwTXVndmRoVS1hNUVTRzRqQjA3Mmp6bFdxeEI5OU9UaFk4dFhSZThZZlNTOXN3YTczZlpJZlNNRENUNF9kano4ZHBYZ1l2ZmhIUDQ5OXZKbFMxNFdQeTEzSzhkOXNmTURJTE1oUGtBejc4azRDTWh5T3FWMGdtTzZwMzFURGVpYkgxS2I5WkNvT0hFSHl0M3JnbFp2eGZqeUFfdUxHU1VqdHEtQnFBOXd1WUVVVDlLM3pad2JWaXBlTW42N2NSeU0xTnhLb1VpS2tOMWVfNE5WY295?oc=5",
+      "source": "Facebook",
+      "publishedAt": "2026-12-09T09:11:44.000Z",
+      "category": "traffic",
+      "topic": "traffic"
+    }
+  ]
 }
