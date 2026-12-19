@@ -1,5 +1,24 @@
 {
-  "fetchedAt": "2026-11-19T15:28:39.437Z",
+  "fetchedAt": "2026-12-19T16:44:52.787Z",
   "source": "Google News RSS",
-  "items": []
+  "items": [
+    {
+      "id": "b5a68d5076",
+      "title": "President Ferdinand “Bongbong” Marcos Jr. leads the inauguration of the Cavite-Laguna Expressway (CALAX) Project Subsections 1 and 2 and the CAVITEX-CALAX Link (CCLINK) in Barangay Pasong Camachile II, General Trias City, Cavite on Wednesday.\n\nAlso present is Metro Pacific Investments Corp. chairman Manuel V. Pangilinan.\n\nThe newly opened 18-kilometer sections connect Kawit to Governor’s Drive in General Trias City, providing a direct link between CALAX and the Manila-Cavite Expressway.\n\nThe opening brings CALAX’s operational length to 44.6 kilometers, connecting Kawit, Cavite to Mamplasan, Biñan, Laguna, and reducing travel time from about 1 hour and 30 minutes to 40 minutes. (Photos by Ryan Baldemor/The Philippine STAR)",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUXcwTXVndmRoVS1hNUVTRzRqQjA3Mmp6bFdxeEI5OU9UaFk4dFhSZThZZlNTOXN3YTczZlpJZlNNRENUNF9kano4ZHBYZ1l2ZmhIUDQ5OXZKbFMxNFdQeTEzSzhkOXNmTURJTE1oUGtBejc4azRDTWh5T3FWMGdtTzZwMzFURGVpYkgxS2I5WkNvT0hFSHl0M3JnbFp2eGZqeUFfdUxHU1VqdHEtQnFBOXd1WUVVVDlLM3pad2JWaXBlTW42N2NSeU0xTnhLb1VpS2tOMWVfNE5WY295?oc=5",
+      "source": "Facebook",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "category": "traffic",
+      "topic": "traffic"
+    },
+    {
+      "id": "11e13119bf",
+      "title": "LIBRENG TOLL SA CALAX\n\nUPDATE: President Ferdinand Marcos Jr. and MPTC have announced that the new subsections of the Cavite-Laguna Expressway, which will open at 12am on Thursday, December 10, will be toll-free for one month. \n\nThis covers the Kawit Centennial Interchange, Open Canal Interchange, and the 1.3-km CAVITEX-CALAX Link (CCLINK). | via Andrea Taguines, ABS-CBN News",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUW1yTXF4QXJGbHAwb0NZcFNtRnlXWHdKZ18yY0hsb25faWlaV1k5Y3pjaXkzbmxNNkZ2djF5TGRvVllSMXlnZWhYRUFSZVRxaXJ0TU14aFkxQ1NPRm9fNFpOVElLNm9NOGdXODV1d0dLQUFQYVRjaEF6cGRYTlRlcjlVMkhFZE1Memd5TFB5VGtKVHI3WFdmQ1hKWmZlM08xUTRuLTV1Q3puQjhyMkUxLUUxa1puVDBnZDg3blZKTVJ4T2NmVWN0Y2hZOTdkczlhV1VzSG1vbw?oc=5",
+      "source": "Facebook",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "category": "traffic",
+      "topic": "traffic"
+    }
+  ]
 }
