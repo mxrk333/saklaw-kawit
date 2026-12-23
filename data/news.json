@@ -1,5 +1,24 @@
 {
-  "fetchedAt": "2026-11-19T15:28:39.437Z",
+  "fetchedAt": "2026-12-23T05:24:41.137Z",
   "source": "Google News RSS",
-  "items": []
+  "items": [
+    {
+      "id": "11e13119bf",
+      "title": "LIBRENG TOLL SA CALAX\n\nUPDATE: President Ferdinand Marcos Jr. and MPTC have announced that the new subsections of the Cavite-Laguna Expressway, which will open at 12am on Thursday, December 10, will be toll-free for one month. \n\nThis covers the Kawit Centennial Interchange, Open Canal Interchange, and the 1.3-km CAVITEX-CALAX Link (CCLINK). | via Andrea Taguines, ABS-CBN News",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUW1yTXF4QXJGbHAwb0NZcFNtRnlXWHdKZ18yY0hsb25faWlaV1k5Y3pjaXkzbmxNNkZ2djF5TGRvVllSMXlnZWhYRUFSZVRxaXJ0TU14aFkxQ1NPRm9fNFpOVElLNm9NOGdXODV1d0dLQUFQYVRjaEF6cGRYTlRlcjlVMkhFZE1Memd5TFB5VGtKVHI3WFdmQ1hKWmZlM08xUTRuLTV1Q3puQjhyMkUxLUUxa1puVDBnZDg3blZKTVJ4T2NmVWN0Y2hZOTdkczlhV1VzSG1vbw?oc=5",
+      "source": "Facebook",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "category": "traffic",
+      "topic": "traffic"
+    },
+    {
+      "id": "6ffb40b0f1",
+      "title": "Kawit to Biñan drops to 45 minutes as the full CALAX opens and the new stretch goes toll-free for a month",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVWmR2V1pDN09ZMThmUzd6YUVYcWZ4WG13emJQSGJza0pxZXhrOE9YTjdGdUJzbFJMMVVtSEJZdHdacXZkTThaaGVoRm1TR0VqRkx2cFBmdDFFMWQ4Y0RRRDJncUdPVEcxRW9HTnc2Q21HLVZ3anlpWHFROGdtM28?oc=5",
+      "source": "astig.ph",
+      "publishedAt": "2026-12-09T14:35:35.000Z",
+      "category": "traffic",
+      "topic": "traffic"
+    }
+  ]
 }
